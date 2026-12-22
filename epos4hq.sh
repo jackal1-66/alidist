@@ -1,7 +1,7 @@
 package: EPOS4HQ
 version: "%(tag_basename)s"
-tag: "v1.0hq-alice6"
-source: https://github.com/alisw/EPOS4.git
+tag: "v1.0hq-alice-optimised"
+source: https://github.com/jackal1-66/EPOS4.git
 requires:
   - ROOT
   - fastjet
